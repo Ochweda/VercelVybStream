@@ -240,8 +240,8 @@ export default function ProfileContent() {
       <td className="py-6 px-4 text-[#2C2C2C] group-hover:text-white dark:text-[#FFFFFF]">{subscription.expiryDate}</td>
       <td className="py-6 px-4">
         <span className="inline-flex items-center">
-          <span className="w-2 h-2 bg-[#06a54c] rounded-full mr-2"></span>
-          <span className="text-[#06a54c] group-hover:text-white font-normal">{subscription.status}</span>
+          <span className="w-2 h-2 bg-[#06a54c] group-hover:bg-[#2ee17c] rounded-full mr-2"></span>
+          <span className="text-[#06a54c] group-hover:text-[#2ee17c] font-normal">{subscription.status}</span>
         </span>
       </td>
       <td className="py-6 px-4">
