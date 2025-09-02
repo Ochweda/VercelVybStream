@@ -218,7 +218,7 @@ export default function ProfileContent() {
   {subscriptions.map((subscription) => (
     <tr 
       key={subscription.id} 
-      className="border-b border-[#f2f2f2] cursor-pointer hover:bg-[#c62676] hover:text-[#FFFFFF] dark:hover:bg-gray-800 pl-40 rounded-sm transform transition-all duration-200 ease-in-out hover:scale-105 hover:shadow-lg hover:shadow-black/20 hover:-translate-y-1"
+      className="border-b border-[#f2f2f2] cursor-pointer hover:bg-[#c62676] hover:text-[#FFFFFF] dark:hover:bg-gray-800 pl-40 rounded-sm transform transition-all duration-200 ease-in-out hover:scale-105 hover:shadow-lg hover:shadow-black/20 hover:-translate-y-1 group"
       onClick={() => handleSubscriptionClick()}
     >
       <td className="py-6 px-4 overflow-visible">
